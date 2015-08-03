@@ -1,7 +1,5 @@
-#One-sentence summary of this page.
-
 # Introduction
-*The Factory Tour*
+**The Factory Tour**
   * A very simple factory
   * Factory Method
   * Abstract Factory
@@ -9,7 +7,7 @@
 We are going to look at several different types of factories, including a very simple factory that does not necessarily conform to the patterns that were laid out by the original gang of four book. We take a look at the factory method this is the more formal expression of the software factory. And finally the abstract factory pattern.
 
 # Motivating Example
-*Consider factories when:*
+**Consider factories when:**
   * Unsure which concrete implementation of an interface I want to return
   * Creation should be separated from representation of an object
   * Lots of if/else blocks when deciding which concrete class to create
