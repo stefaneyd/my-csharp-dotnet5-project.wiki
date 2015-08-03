@@ -1,4 +1,4 @@
-#summary One-sentence summary of this page.
+#One-sentence summary of this page.
 
 # Introduction
 *The Factory Tour*
@@ -25,7 +25,8 @@ And finally any time we have a lot of if/else blocks, or select switch statement
 
 Here we have a very simple application, command-line executable. And it simply takes a command-line argument specifying a name of a car in this case a class that we would like to instantiate. After we get that car we get that IAuto instance back, this is an interface IAuto, and we get that back from our !GetCar method. We then take our car and turn it on and off. You can see in our !GetCar method we are making the choices of which type of car we want to instantiate and return.
 
-`class Program
+```
+class Program
 {
   static void Main(string[] args)
   {
@@ -48,7 +49,8 @@ Here we have a very simple application, command-line executable. And it simply t
         return new NullCar();
     }
   }
-}`
+}
+```
 
 Now we have a car that we'd like to add to our list of cars that we have access to. We create a new class "AudiTTS". In order to get this Audi to be available in the command-line, we need to add a new case statement in our switch statement. But in doing so we are violating the [open closed principle](http://en.wikipedia.org/wiki/Open/closed_principle), which states that our classes should be open for extension but closed for modification and we just modified the case statement to include a new car in our list. The other problem is that each time we add a car we need to modify the switch statement
 
